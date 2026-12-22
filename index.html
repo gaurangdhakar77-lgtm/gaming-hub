@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaming Hub</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10111b;
+  color: white;
+}
+header {
+  padding: 22px;
+  background: #191b2b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h2 { color: #8b7cff; }
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg,#252052,#111827);
+}
+.hero h1 { font-size: 42px; }
+.hero span { color: #9b8cff; }
+.hero p { color: #ccc; }
+button {
+  background: #7662ff;
+  color: white;
+  border: 0;
+  padding: 13px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+section { padding: 35px 20px; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: #202236;
+  padding: 24px;
+  border-radius: 12px;
+}
+.card h3 { color: #a99cff; }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>🎮 GAMING HUB</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>WELCOME TO <span>GAMING HUB</span></h1>
+  <p>Your ultimate destination for gaming news, guides and tips.</p>
+  <button onclick="explore()">Explore Games</button>
+</div>
+
+<section id="games">
+  <h2>🔥 Popular Gaming Categories</h2>
+  <div class="games">
+    <div class="card">
+      <h3>⚔️ Action Games</h3>
+      <p>Discover action games and exciting adventures.</p>
+    </div>
+    <div class="card">
+      <h3>🧱 Minecraft</h3>
+      <p>Explore building guides, tips and creativity.</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Battle Royale</h3>
+      <p>Find gaming strategies and useful guides.</p>
+    </div>
+    <div class="card">
+      <h3>🏎️ Racing Games</h3>
+      <p>Explore racing games and driving tips.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Gaming Hub</h2>
+  <p>Gaming Hub is a gaming information platform
+  created to bring gaming guides, tips and resources
+  together in one place.</p>
+</section>
+
+<footer>
+  © 2026 Gaming Hub | Made for Gamers 🎮
+</footer>
+
+<script>
+function explore() {
+  document.getElementById("games").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+</body>
+</html>
